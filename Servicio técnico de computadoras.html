@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Servicio técnico de computadoras</title>
+<meta name="claude:search" content="Página informativa de un técnico independiente que da mantenimiento preventivo y correctivo a computadoras, laptops y periféricos como mouses, teclados y tarjetas de video. Tiene servicios, pasos de trabajo y botón de contacto por WhatsApp. Estilo minimalista beige y negro con animaciones suaves.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header><div class="wrap"><div class="brand">Servicio técnico</div><p>SERVI-TEC</header
+
+<main>
+<div class="wrap hero">
+  <h1>Servicio técnico <span>de computadoras</span></h1>
+  <p>Mantenimiento preventivo y correctivo para tu computadora, laptop y periféricos.</p>
+  <a class="btn" href="https://wa.me/525573105533?text=Hola%2C%20necesito%20servicio%20t%C3%A9cnico%20para%20mi%20equipo" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+  <div class="rule"></div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="reveal">Qué hago</h2>
+    <div class="list">
+      <div class="row reveal">
+        <svg viewBox="0 0 32 32"><rect x="5" y="7" width="22" height="14" rx="1.5"/><path d="M2 25h28"/></svg>
+        <div><h3>Mantenimiento preventivo</h3><p>Limpieza interna, cambio de pasta térmica y revisión general para que tu equipo trabaje fresco y dure más.</p></div>
+      </div>
+      <div class="row reveal">
+        <svg viewBox="0 0 32 32"><path d="M20 6a6 6 0 0 0-6 8L5 23a2.5 2.5 0 0 0 4 4l9-9a6 6 0 0 0 8-6l-4 4-3-1-1-3z"/></svg>
+        <div><h3>Mantenimiento correctivo</h3><p>Diagnóstico y reparación de fallas: lentitud, sobrecalentamiento.</p></div>
+      </div>
+      <div class="row reveal">
+        <svg viewBox="0 0 32 32"><rect x="3" y="10" width="26" height="12" rx="2"/><path d="M8 15h1M12 15h1M16 15h1M20 15h1M24 15h1M10 19h12"/></svg>
+        <div><h3>Periféricos</h3><p>Revisión y limpieza externa e interna a mouses, teclados, tarjetas de video y otros componentes.</p></div>
+      </div>
+      <div class="row reveal">
+        <svg viewBox="0 0 32 32"><rect x="5" y="5" width="9" height="9" rx="2"/><rect x="18" y="5" width="9" height="9" rx="2"/><rect x="5" y="18" width="9" height="9" rx="2"/><rect x="18" y="18" width="9" height="9" rx="2"/></svg>
+        <div><h3>Software</h3><p>Instalación de progromas ofimaticos, y activación de Windows.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="reveal">Cómo trabajo</h2>
+    <div class="cols">
+      <div class="reveal"><h3>Me escribes</h3><p>Cuéntame qué le pasa a tu equipo por WhatsApp.</p></div>
+      <div class="reveal"><h3>Reviso y te explico</h3><p>Te digo qué tiene y cuánto cuesta antes de empezar.</p></div>
+      <div class="reveal"><h3>Lo dejo funcionando</h3><p>Lo reparo o le doy mantenimiento y lo pruebas conmigo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap reveal">
+    <p>¿Necesitas otro servicio? Escríbeme.</p>
+  </div>
+</section>
+</main>
+<footer>Servicio técnico de computadoras</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
